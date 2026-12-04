@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>26CSE0106 - Bootstrap Grid &amp; Utilities</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light text-dark">
+  <header class="bg-dark text-white py-3 border-bottom border-danger border-3">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div>
+        <h1 class="h4 mb-0">CSE Lab Hub</h1>
+        <small class="text-secondary">Chitkara University • 26CSE0106</small>
+      </div>
+      <nav class="d-flex flex-wrap gap-3">
+        <a href="#modules" class="text-white text-decoration-none">Modules</a>
+        <a href="#details" class="text-white text-decoration-none">Details</a>
+        <a href="#notes" class="text-white text-decoration-none">Lab Notes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container my-4">
+    <div class="p-4 mb-4 bg-white border rounded shadow-sm">
+      <span class="badge text-bg-danger mb-2">Bootstrap 5 Grid</span>
+      <h2 class="h3 fw-bold">Responsive Layout with Grid &amp; Utilities</h2>
+      <p class="text-muted mb-3">Built using containers, rows, 12-column responsive classes, gutters, and spacing/flex utilities without custom layout CSS.</p>
+      <a href="#modules" class="btn btn-danger btn-sm px-3">View Modules</a>
+    </div>
+
+    <div class="row g-4" id="modules">
+      <div class="col-12 col-lg-8">
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <div class="card h-100 border shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <span class="text-danger small fw-bold text-uppercase">Grid Basics</span>
+                <h3 class="h5 mt-1">Containers &amp; Columns</h3>
+                <p class="small text-secondary flex-grow-1"><code>.container</code> centers content while <code>.row</code> and <code>.col-*</code> split width into 12 columns across breakpoints.</p>
+                <span class="badge text-bg-light border align-self-start">col-md-6</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="card h-100 border shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <span class="text-danger small fw-bold text-uppercase">Spacing &amp; Gutters</span>
+                <h3 class="h5 mt-1">Margins, Padding &amp; Gap</h3>
+                <p class="small text-secondary flex-grow-1">Use <code>p-*</code>, <code>m-*</code>, <code>my-*</code>, and <code>g-*</code> to control inner padding, outer spacing, and column gaps cleanly.</p>
+                <span class="badge text-bg-light border align-self-start">g-3 / my-4</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="card h-100 border shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <span class="text-danger small fw-bold text-uppercase">Flexbox Utilities</span>
+                <h3 class="h5 mt-1">Alignment &amp; Flow</h3>
+                <p class="small text-secondary flex-grow-1">Combine <code>d-flex</code>, <code>flex-wrap</code>, <code>justify-content-between</code>, and <code>align-items-center</code> for quick rows.</p>
+                <span class="badge text-bg-light border align-self-start">d-flex</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="card h-100 border shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <span class="text-danger small fw-bold text-uppercase">Visual Polish</span>
+                <h3 class="h5 mt-1">Borders, Cards &amp; Text</h3>
+                <p class="small text-secondary flex-grow-1">Style surfaces quickly with <code>bg-white</code>, <code>border</code>, <code>rounded</code>, <code>shadow-sm</code>, and text helpers.</p>
+                <span class="badge text-bg-light border align-self-start">shadow-sm</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="col-12 col-lg-4" id="details">
+        <div class="bg-white border rounded p-3 shadow-sm mb-3">
+          <h2 class="h6 text-uppercase fw-bold pb-2 mb-3 border-bottom">Student Info</h2>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-2"><strong>Name:</strong> Tushant Aggarwal</li>
+            <li class="mb-2"><strong>Roll No:</strong> 2610990437</li>
+            <li class="mb-2"><strong>Batch:</strong> B.E. CSE • Group G-13</li>
+            <li><strong>Course:</strong> 26CSE0106</li>
+          </ul>
+        </div>
+
+        <div class="bg-white border rounded p-3 shadow-sm" id="notes">
+          <h2 class="h6 text-uppercase fw-bold pb-2 mb-3 border-bottom">Breakpoint Check</h2>
+          <p class="small text-secondary mb-2">Cards stack into 1 column on small screens, 2 columns on medium screens, and sit beside the sidebar on large screens.</p>
+          <div class="p-2 bg-light border rounded small">
+            Active grid: <code>col-lg-8</code> + <code>col-lg-4</code>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-secondary text-center py-3 small mt-5">
+    <div class="container">Chitkara University • 26CSE0106 Bootstrap Grid &amp; Utilities</div>
+  </footer>
+</body>
+</html>

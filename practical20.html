@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department of CSE - Chitkara University</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f4f5f7; color: #1e293b; line-height: 1.5; }
+
+    header { background: #b80d28; color: #fff; padding: 16px 24px; }
+    header h1 { font-size: 22px; }
+    header p { font-size: 13px; color: #ffe4e8; margin-top: 4px; }
+
+    nav { background: #181818; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: #fff; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: #fbbf24; text-decoration: underline; }
+
+    .container { max-width: 1020px; margin: 22px auto; padding: 0 16px; display: flex; flex-wrap: wrap; gap: 20px; }
+    main { flex: 2 1 540px; min-width: 0; }
+    aside { flex: 1 1 260px; min-width: 0; background: #fff; border: 1px solid #cbd5e1; padding: 16px; align-self: flex-start; }
+
+    .hero { background: #fff; border: 1px solid #cbd5e1; padding: 18px; margin-bottom: 18px; }
+    .hero img { width: 100%; height: 220px; object-fit: cover; display: block; margin-bottom: 12px; }
+    .hero h2 { font-size: 19px; color: #b80d28; margin-bottom: 6px; }
+    .hero p { font-size: 14px; color: #475569; margin-bottom: 12px; }
+    .btn { display: inline-block; background: #b80d28; color: #fff; text-decoration: none; padding: 7px 14px; font-size: 13px; font-weight: bold; }
+    .btn:hover { background: #92081e; }
+
+    .cards { display: flex; flex-wrap: wrap; gap: 16px; }
+    .card { flex: 1 1 240px; background: #fff; border: 1px solid #cbd5e1; padding: 14px; display: flex; flex-direction: column; }
+    .card h3 { font-size: 16px; color: #0f172a; margin-bottom: 6px; }
+    .card p { font-size: 13px; color: #475569; margin-bottom: 12px; }
+    .card .link { margin-top: auto; color: #b80d28; text-decoration: none; font-size: 13px; font-weight: bold; }
+    .card .link:hover { text-decoration: underline; }
+
+    aside h2 { font-size: 16px; color: #b80d28; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; }
+    aside ul { list-style: none; }
+    aside li { padding: 7px 0; border-bottom: 1px solid #f1f5f9; font-size: 13px; }
+    aside li:last-child { border-bottom: none; }
+    aside a { color: #1e293b; text-decoration: none; }
+    aside a:hover { color: #b80d28; text-decoration: underline; }
+
+    footer { background: #181818; color: #cbd5e1; text-align: center; padding: 14px; font-size: 12px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Computer Science &amp; Engineering</h1>
+    <p>Chitkara University, Punjab &bull; B.E. CSE Academic Portal</p>
+  </header>
+
+  <nav aria-label="Primary navigation">
+    <a href="#announcements">Announcements</a>
+    <a href="#programs">Programs</a>
+    <a href="#timetable">Timetable</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <main>
+      <section class="hero" id="announcements">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80" alt="Chitkara University campus building">
+        <h2>Semester 1 Lab &amp; Project Submissions Open</h2>
+        <p>First-year B.E. CSE students can review practical evaluation dates, lab room schedules, and submission guidelines for the current term.</p>
+        <a href="#programs" class="btn">Explore Courses</a>
+      </section>
+
+      <section class="cards" id="programs">
+        <article class="card">
+          <h3>Web Technologies (26CSE0106)</h3>
+          <p>Covers semantic HTML5, CSS3 layouts, responsive design, forms, and static website deployment.</p>
+          <a href="#timetable" class="link">View Lab Schedule &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Programming in C</h3>
+          <p>Focuses on control flow, functions, arrays, pointers, structures, and problem-solving labs.</p>
+          <a href="#timetable" class="link">Check Lab Slots &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Computer Systems</h3>
+          <p>Introduces digital logic, processor basics, memory hierarchy, and Linux command-line tools.</p>
+          <a href="#contact" class="link">Faculty Desk &rarr;</a>
+        </article>
+      </section>
+    </main>
+
+    <aside id="timetable">
+      <h2>Quick Notices</h2>
+      <ul>
+        <li><a href="#announcements">Practical Viva Batch List Released</a></li>
+        <li><a href="#programs">Group G-13 Lab Assessment Details</a></li>
+        <li><a href="#contact">Central Library Extended Hours</a></li>
+        <li><a href="#contact">CSE Academic Coordinator Office</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer id="contact">
+    Chitkara University, Punjab &bull; Department of Computer Science &amp; Engineering
+  </footer>
+</body>
+</html>

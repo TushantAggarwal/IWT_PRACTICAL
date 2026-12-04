@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Udaan Fest 2026 - College Event</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+  line-height: 1.5;
+}
+
+header {
+  background: #881337;
+  color: #fff;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+header h1 { font-size: 20px; }
+header p { font-size: 12px; color: #fecdd3; }
+
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 4px 8px;
+}
+
+nav a:hover { background: #9f1239; }
+
+main {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 0 14px;
+}
+
+.hero, .card, .media {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.hero-text { flex: 1 1 280px; min-width: 0; }
+.hero-text h2 { font-size: 21px; margin: 6px 0; }
+.hero-text p { font-size: 14px; color: #4b5563; margin-bottom: 10px; }
+
+.badge {
+  background: #ffe4e6;
+  color: #881337;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 7px;
+}
+
+.btn {
+  display: inline-block;
+  background: #881337;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero img {
+  flex: 1 1 260px;
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.card {
+  flex: 1 1 250px;
+  min-width: 0;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+.card span {
+  font-size: 11px;
+  font-weight: bold;
+  color: #881337;
+}
+
+.card h3 { font-size: 16px; margin: 4px 0; }
+.card p { font-size: 13px; color: #4b5563; }
+
+video {
+  width: 100%;
+  max-height: 250px;
+  background: #000;
+  margin-top: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 14px;
+  font-size: 12px;
+  color: #4b5563;
+  border-top: 1px solid #d1d5db;
+}
+
+@media (max-width: 600px) {
+  .hero img { height: 150px; }
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div>
+    <h1>Udaan Fest 2026</h1>
+    <p>Chitkara University Cultural &amp; Tech Night</p>
+  </div>
+  <nav>
+    <a href="#top">Home</a>
+    <a href="#events">Events</a>
+    <a href="#video">Highlights</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <span class="badge">CAMPUS FEST</span>
+      <h2>Live Stage, Battle of Bands &amp; Hack Night</h2>
+      <p>Dec 18, 2026 &bull; 5:00 PM &bull; Open Air Amphitheatre</p>
+      <a href="#events" class="btn">View Schedule</a>
+    </div>
+    <img src="https://media.istockphoto.com/id/1913125761/photo/silhouettes-of-people-dancing-and-rising-hands-at-open-air-summer-festival.jpg?s=612x612&w=0&k=20&c=HqEoqMCPEyOR4uhOnc03sDONY267HJqwXcqTMZjqqPw=" alt="College festival crowd">
+  </section>
+
+  <section class="grid" id="events">
+    <article class="card">
+      <img src="https://images.stockcake.com/public/a/3/f/a3f8b760-2322-4a3c-9b54-135256ba67d1_large/live-concert-vibes-stockcake.jpg" alt="Live concert stage" loading="lazy">
+      <span>5:30 PM &bull; MAIN STAGE</span>
+      <h3>Rock Band Night</h3>
+      <p>Live student bands performing with full sound and stage lights.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcuUM4_m1XyBOSnwYdcnwcagEdOLhMUDdg2dHsLC9xDgUer0B7F5xVajr8&s=10" alt="Group dance on stage" loading="lazy">
+      <span>7:00 PM &bull; DANCE ARENA</span>
+      <h3>Crew Dance Face-Off</h3>
+      <p>Group choreography battles from first-year and senior teams.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=75" alt="Students celebrating" loading="lazy">
+      <span>8:30 PM &bull; CAMPUS QUAD</span>
+      <h3>Food Stalls &amp; Open Mic</h3>
+      <p>Evening snacks, group photos, and open mic wrap-up.</p>
+    </article>
+  </section>
+
+  <section class="media" id="video">
+    <h3>Fest Highlights</h3>
+    <video controls preload="metadata">
+      <source src="13054630-hd_1920_1080_30fps.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </section>
+</main>
+
+<footer>
+  Udaan Fest 2026 &bull; Chitkara University
+</footer>
+
+</body>
+</html>
