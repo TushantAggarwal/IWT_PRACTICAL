@@ -1,0 +1,4 @@
+
+OVERVIEW :-
+
+Semantic HTML5 tags structure a Chitkara University Computer Science and Engineering department page on a lightblue background. The markup uses <header>, <nav> anchor links (#home, #about, #courses, #contact), <section> blocks, <article> elements for the overview and <ul> course list, <aside> for "Latest Updates", and <footer id="contact"> for address, email, and copyright text. The screenshot displays the centered header and navigation links, department sections, updates block, and footer.

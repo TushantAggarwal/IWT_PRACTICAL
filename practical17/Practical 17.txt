@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+"CSE Lab Hub" builds a responsive layout using Bootstrap 5.3.8 grid and utility classes without custom layout rules. It uses .container, .row, g-4/g-3 gutters, col-12/col-md-6/col-lg-8/col-lg-4 columns, and spacing, flex, card, border, shadow, and badge utilities. Four module cards appear alongside student info and breakpoint notes in the sidebar.

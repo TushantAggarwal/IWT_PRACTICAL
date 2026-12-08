@@ -1,0 +1,4 @@
+
+OVERVIEW :-
+
+The Chitkara Chronicle" uses viewport units, relative units (rem), and media queries for a responsive news layout. The header uses 5vw horizontal padding, .paper-grid uses width: min(92vw, 74rem) with flex columns, and @media (max-width: 768px) stacks .main-desk and .sidebar-desk. Articles cover Semester 1 lab evaluations, a cybersecurity hackathon, clean-tech prototypes, library hours, and Campus Wire items.

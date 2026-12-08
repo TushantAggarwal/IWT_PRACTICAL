@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+Pseudo-classes and ::before / ::after pseudo-elements insert text and symbols without changing HTML markup. Rules add [Exp 16] and - 26CSE0106 to header h1, > and (Done) to .list li, quote marks around blockquote, a red * on .form label.req, and >> on button, paired with :hover, :active, :focus, :nth-child(even), :valid, and ::selection. The screenshot shows these markers and states rendered in the browser.

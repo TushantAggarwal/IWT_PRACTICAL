@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+A CSE department portal is corrected for layout alignment, working internal links, and clean HTML/CSS structure. Flex properties (min-width: 0, align-self: flex-start, and margin-top: auto on .card .link) keep columns and card links aligned across the campus hero card, three course cards, "Quick Notices" sidebar, and footer. The screenshot shows the aligned portal layout and working navigation sections.

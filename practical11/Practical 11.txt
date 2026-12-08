@@ -1,0 +1,4 @@
+
+OVERVIEW :-
+
+Inline, internal, and external CSS are combined to demonstrate selectors, color values, CSS units, and typography. External styling is linked via style11.css (alongside a STYLE – CSS block), internal CSS styles .section-heading, .unit-badge, and .quote-text, and an inline style attribute formats the notice box. Badges highlight px, rem, em, and % units alongside element, class, and #highlight-topic ID selectors. The screenshot displays the three cards, unit badges, and italicized serif quote.

@@ -1,0 +1,4 @@
+
+OVERVIEW :-
+
+"Campus Bite Menu" uses CSS Flexbox to arrange navigation items and four food cards (Farmhouse Pizza, Crispy Burger, Peri-Peri Fries, and Cold Coffee). The .menu container uses display: flex, flex-wrap: wrap, and gap, while each .card uses flex-direction: column and margin-top: auto on .row to align prices and Order buttons at the bottom. A @media (max-width: 560px) rule switches navigation and cards to full-width column layout.

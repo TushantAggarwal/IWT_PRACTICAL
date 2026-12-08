@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhookh &amp; Brew - Campus Cafe</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#faf7f2;color:#26211d}
+header{background:#3b2314;color:#fff8ef;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+nav a{color:#fff8ef;text-decoration:none;margin-left:14px;font-size:14px;font-weight:bold}
+main{max-width:860px;margin:20px auto;padding:0 14px}
+.hero{background:#fff;border:1px solid #e6d5c1;border-left:4px solid #c05621;border-radius:6px;padding:16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.hero img{width:260px;max-width:100%;height:150px;object-fit:cover;border-radius:5px}
+.hero div{flex:1 1 240px}
+h1{font-size:19px}
+h2{font-size:20px;margin-bottom:6px}
+p{font-size:13px;color:#574b42;line-height:1.5}
+.btn{display:inline-block;margin-top:10px;background:#c05621;color:#fff;padding:8px 14px;border-radius:4px;text-decoration:none;font-size:13px;font-weight:bold;border:none;cursor:pointer}
+.grid{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.card{flex:1 1 220px;background:#fff;border:1px solid #e6d5c1;border-radius:6px;padding:12px}
+.card img{width:100%;height:120px;object-fit:cover;border-radius:4px;margin-bottom:8px}
+.card h3{font-size:15px;margin-bottom:3px}
+.price{font-size:12px;font-weight:bold;color:#9c4221;margin-bottom:4px}
+video{width:100%;max-height:230px;border-radius:6px;background:#1c1917;display:block}
+form{background:#fff;border:1px solid #e6d5c1;border-radius:6px;padding:14px;margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+label{display:block;font-size:12px;font-weight:bold;margin-bottom:4px}
+input,select{padding:7px 9px;border:1px solid #cbb69e;border-radius:4px;font-size:13px}
+footer{text-align:center;font-size:12px;color:#6b5d52;padding:16px}
+@media(max-width:600px){nav a{margin-left:0;margin-right:12px}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <h1>Bhookh &amp; Brew</h1>
+  <nav>
+    <a href="#top">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#order">Order</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Coffee and snacks on cafe table" loading="eager">
+    <div>
+      <h2>Chai, Toast &amp; Break Corner</h2>
+      <p>Quick snacks, hot cutting chai, and evening tables right near the campus block.</p>
+      <a href="#order" class="btn">Quick Order</a>
+    </div>
+  </section>
+
+  <section class="grid" id="menu">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&amp;fit=crop&amp;w=600&amp;q=75" alt="Grilled veg sandwich" loading="lazy">
+      <h3>Grilled Veg Sandwich</h3>
+      <div class="price">Rs. 65</div>
+      <p>Toasted bread with spiced potato, cheese, and chutney.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&amp;fit=crop&amp;w=600&amp;q=75" alt="Masala cutting chai" loading="lazy">
+      <h3>Masala Cutting Chai</h3>
+      <div class="price">Rs. 25</div>
+      <p>Fresh ginger and elaichi tea for lab breaks.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=600&amp;q=75" alt="Farmhouse pizza slice" loading="lazy">
+      <h3>Farmhouse Pizza Slice</h3>
+      <div class="price">Rs. 80</div>
+      <p>Capsicum, onion, and corn slice served warm.</p>
+    </article>
+  </section>
+
+  <section class="card">
+    <h3>Cafe Counter Clip</h3>
+    <video controls muted preload="metadata" >
+      <source src="44576-439924992.mp4" type="video/mp4">
+      Your browser does not support video playback.
+    </video>
+  </section>
+
+  <form id="order" action="#top" method="get">
+    <div>
+      <label for="n">Name</label>
+      <input id="n" type="text" value="Tushant Aggarwal" required>
+    </div>
+    <div>
+      <label for="m">Item</label>
+      <select id="m">
+        <option>Grilled Veg Sandwich - Rs. 65</option>
+        <option>Masala Cutting Chai - Rs. 25</option>
+        <option>Farmhouse Pizza Slice - Rs. 80</option>
+      </select>
+    </div>
+    <button type="submit" class="btn">Place Order</button>
+  </form>
+</main>
+
+<footer>Bhookh &amp; Brew &bull; <a href="#top">Top</a></footer>
+
+</body>
+</html>

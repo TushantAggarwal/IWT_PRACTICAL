@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+"CU ChalkPad" uses Bootstrap 5.3.3 navbar, grid, card, form, badge, and button components for a student portal interface. A crimson .navbar displays links and roll/name details, the left column holds a circular my photo.jpg.jpeg, CGPA 9.9 and Attd. 87.44% badges, and a gatepass/leave form, and the right column has a subject search box and four Semester 1 subject cards with attendance figures.

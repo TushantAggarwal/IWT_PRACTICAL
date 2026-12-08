@@ -1,0 +1,4 @@
+OVERVIEW :-
+
+HTML5 validation attributes and CSS validity rules are added to the student registration form. The code uses required, minlength, maxlength, pattern, title, and placeholder on text, roll number, phone, and password inputs, plus type="email", type="date" (min/max), and type="number" (min/max/step). CSS applies green borders (#2e7d32) to filled valid fields, red borders (#b80d28) to invalid ones, and print rules via @media print. The screenshot shows green borders on the name and roll fields and a red border on the empty date field.
+ 

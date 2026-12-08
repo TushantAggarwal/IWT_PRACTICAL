@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+"CampusStore" demonstrates margins, padding, borders, backgrounds, fixed sizes, and box-sizing: border-box across four .product-card items. Each inline-block card (width: 23.5%, height: 395px on wide viewports) holds a product photo, category, title, description, current/old prices, and an Add to Cart link, with media queries at 900px and 540px. The screenshot shows the dark navbar, banner, and four product cards arranged two per row.

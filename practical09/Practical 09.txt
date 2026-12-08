@@ -1,0 +1,2 @@
+OVERVIEW :-
+A Chitkara University student portal page organizes campus information across <header>, <nav>, <main>, <section>, and <footer> elements. It includes a university logo image, top navigation links, a dashboard section with a campus photo and reminder, a five-item notices list, a BTECH subject table, student support text, and a contact footer. The screenshot displays the centered university header, navigation bar, campus image, notices, course table, and footer.

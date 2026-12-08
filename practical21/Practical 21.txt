@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+"Udaan Fest 2026" applies responsive layout and media loading optimizations to a college event page. It uses object-fit: cover on images, loading="lazy" on the three event card images, <video controls preload="metadata"> for 13054630-hd_1920_1080_30fps.mp4, and @media (max-width:600px) to set .hero img height to 150px. The screenshot shows the fest header, hero banner, three event cards, and video player.

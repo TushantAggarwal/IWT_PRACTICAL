@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - Tushant Aggarwal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* Inheritance: font-family, line-height, and color pass down to child elements */
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #222;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+
+    /* Element selector */
+    h1 { font-size: 22px; }
+    h2 { font-size: 17px; margin-bottom: 8px; }
+    p { margin-bottom: 10px; }
+
+    /* Class selector */
+    .profile-card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #ccc;
+      padding: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #1e293b;
+      padding: 3px 8px;
+      font-size: 12px;
+      margin: 4px 4px 0 0;
+    }
+
+    /* Combined selectors: descendant (.skills li), child (.info > span), grouping (h2, h3) */
+    h2, h3 { color: #b80d28; }
+    .info > span { font-weight: bold; }
+    .skills ul { margin: 8px 0 0 20px; }
+    .skills li { margin-bottom: 4px; }
+
+    /* Attribute selectors */
+    a[href^="mailto"] { color: #b80d28; text-decoration: none; }
+    input[type="text"] {
+      width: 100%;
+      padding: 6px 8px;
+      border: 1px solid #888;
+      margin-top: 6px;
+    }
+
+    /* Specificity: ID (#student-header) overrides class (.header-box) and element (header) */
+    header { background: #333; color: #fff; padding: 14px; }
+    .header-box { background: #1e293b; }
+    #student-header { background: #b80d28; color: #fff; padding: 16px; margin-bottom: 16px; }
+    #student-header p { margin: 4px 0 0; font-size: 13px; color: #ffe4e8; }
+
+    .section { margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid #e5e5e5; }
+    .section:last-child { border-bottom: none; margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <div class="profile-card">
+    <header id="student-header" class="header-box">
+      <h1>Tushant Aggarwal</h1>
+      <p>B.E. Computer Science &amp; Engineering • Semester 1 • Group G-13</p>
+    </header>
+
+    <div class="section info">
+      <h2>Academic Details</h2>
+      <p><span>Roll Number:</span> 2610990437</p>
+      <p><span>University:</span> Chitkara University, Punjab</p>
+      <p><span>Course:</span> Introduction to Web Technologies (26CSE0106)</p>
+      <p><span>Contact:</span> <a href="mailto:tushant0437.becse26@chitkara.edu.in">tushant0437.becse26@chitkara.edu.in</a></p>
+    </div>
+
+    <div class="section skills">
+      <h2>Technical Skills</h2>
+      <div>
+        <span class="badge">HTML5</span>
+        <span class="badge">CSS3</span>
+        <span class="badge">C Programming</span>
+        <span class="badge">Linux Basics</span>
+      </div>
+      <ul>
+        <li>Semantic page structure and accessible forms</li>
+        <li>Box model, Flexbox, and responsive layouts</li>
+        <li>Version control and GitHub Pages hosting</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Quick Bio Note</h2>
+      <input type="text" value="1st-year CSE student building practical web pages" readonly>
+    </div>
+  </div>
+</body>
+</html>

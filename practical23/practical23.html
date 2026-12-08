@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSE Department Portal - Chitkara University</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5f7;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+header {
+  background: #b80d28;
+  color: #fff;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+header h1 { font-size: 19px; }
+header p { font-size: 12px; color: #ffe4e6; }
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 4px 8px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background: #8f091e;
+  outline: 2px solid #fde047;
+  outline-offset: 2px;
+}
+
+main {
+  max-width: 900px;
+  margin: 18px auto;
+  padding: 0 14px;
+}
+
+.banner, .card, .notice-box {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  padding: 15px;
+  margin-bottom: 16px;
+}
+
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.banner-text { flex: 1 1 260px; min-width: 0; }
+.banner-text h2 { font-size: 19px; margin: 5px 0; }
+.banner-text p { font-size: 13px; color: #4b5563; margin-bottom: 10px; }
+
+.tag {
+  background: #ffe4e6;
+  color: #b80d28;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 7px;
+}
+
+.btn {
+  display: inline-block;
+  background: #b80d28;
+  color: #fff;
+  text-decoration: none;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.banner img {
+  flex: 1 1 240px;
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.card {
+  flex: 1 1 240px;
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+.card h3 { font-size: 16px; color: #b80d28; margin-bottom: 5px; }
+.card p { font-size: 13px; color: #4b5563; margin-bottom: 8px; }
+.card a { color: #181818; font-size: 13px; font-weight: bold; text-decoration: none; }
+.card a:hover { color: #b80d28; text-decoration: underline; }
+
+.notice-box h3 { font-size: 16px; margin-bottom: 8px; }
+.notice-box ul { padding-left: 18px; font-size: 13px; }
+.notice-box li { margin-bottom: 5px; }
+
+footer {
+  background: #181818;
+  color: #d1d5db;
+  text-align: center;
+  padding: 12px;
+  font-size: 12px;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div>
+    <h1>Department of CSE</h1>
+    <p>Chitkara University, Punjab &bull; Academic Noticeboard</p>
+  </div>
+  <nav aria-label="Main navigation">
+    <a href="#top">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#updates">Updates</a>
+    <a href="index.html">Lab Index</a>
+  </nav>
+</header>
+
+<main>
+  <section class="banner">
+    <div class="banner-text">
+      <span class="tag">UPDATED &bull; DEC 2026</span>
+      <h2>B.E. CSE Semester 1 Lab Evaluation Schedule</h2>
+      <p>Final practical file submission and viva dates for Group G-13 have been updated.</p>
+      <a href="#updates" class="btn">Check Dates</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=75" alt="Chitkara University campus building">
+  </section>
+
+  <section class="cards" id="courses">
+    <article class="card">
+      <h3>Web Technologies (26CSE0106)</h3>
+      <p>HTML5 semantics, responsive CSS3 layouts, forms, and GitHub Pages deployment.</p>
+      <a href="index.html">Open Lab Files &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Programming in C (26CSE0101)</h3>
+      <p>Functions, arrays, pointers, structures, and practical lab exercises.</p>
+      <a href="#updates">Viva Timing &rarr;</a>
+    </article>
+
+    <article class="card">
+      <h3>Computer Systems (26CSE0104)</h3>
+      <p>Number systems, memory hierarchy, processor basics, and Linux CLI.</p>
+      <a href="#updates">Lab Room Info &rarr;</a>
+    </article>
+  </section>
+
+  <section class="notice-box" id="updates">
+    <h3>Latest Department Updates</h3>
+    <ul>
+      <li><strong>Dec 10, 2026:</strong> 26CSE0106 GitHub Pages live link verification in Turing Block Lab 3.</li>
+      <li><strong>Dec 12, 2026:</strong> Practical file checking and final attendance lock for Semester 1.</li>
+      <li><strong>Dec 15, 2026:</strong> End-semester lab evaluation for Group G-13 begins at 9:30 AM.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  Chitkara University, Punjab &bull; CSE Department Portal
+</footer>
+
+</body>
+</html>

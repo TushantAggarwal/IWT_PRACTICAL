@@ -1,0 +1,2 @@
+
+This page presents Chitkara University course details on a lightyellow background using lists, a table, and internal/external links. It includes an ordered list (<ol>) of programs, a nested unordered list (<ul>) grouping programming, mathematics, and web development subjects, a bordered <table> for course duration, a link to chitkara.edu.in, and a footer. The screenshot renders the portal layout with numbered courses, nested subject bullets, a course table (including eligibility in the capture), and navigation/footer links.

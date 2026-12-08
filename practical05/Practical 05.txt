@@ -1,0 +1,4 @@
+
+OVERVIEW :-
+
+An HTML5 event page for "University Annual Fest 2026" combines text sections, a gallery table, and an event schedule table on a lightyellow background. The gallery table holds collegefest.jpeg as the event poster in one column, and an MP3 <audio controls> player plus a <video controls> player (djnight.mp4) stacked in the second column. A lower table lists schedule times (10:00 AM, 11:00 AM, 02:00 PM) with alternating row colors. The screenshot matches the fest header, two-column gallery, and schedule table

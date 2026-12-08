@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+A complete "Bhookh & Brew - Campus Cafe" page combines HTML5 structure, CSS3 styling, media, and an order form (note that the aim line in the file repeats Experiment 7's validation aim). It includes a top navigation bar, cafe hero section, three menu cards (Rs. 65, Rs. 25, and Rs. 80), a <video controls muted preload="metadata"> clip (44576-439924992.mp4), and a form with name input and item dropdown. The screenshot shows the rendered cafe page.

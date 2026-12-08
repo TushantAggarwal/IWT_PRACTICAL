@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Chitkara Chronicle - Campus News &amp; Student Dispatch</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body { font-family: Georgia, "Times New Roman", serif; background: #f6f5f2; color: #1a1a1a; font-size: 1rem; line-height: 1.5; }
+
+.masthead { background: #fff; border-bottom: 0.2rem solid #1a1a1a; padding: 2vh 5vw 1.5vh; }
+.masthead-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.75rem; border-bottom: 1px solid #d8d6d0; padding-bottom: 0.85rem; margin-bottom: 0.75rem; }
+.masthead h1 { font-size: clamp(1.5rem, 3vw, 2.35rem); letter-spacing: -0.02em; color: #111; }
+.masthead h1 span { color: #c8102e; }
+.edition-info { font-family: Arial, sans-serif; font-size: 0.8rem; color: #555; }
+
+.section-nav { display: flex; flex-wrap: wrap; gap: 1.4rem; font-family: Arial, sans-serif; }
+.section-nav a { text-decoration: none; color: #222; font-size: 0.88rem; font-weight: bold; }
+.section-nav a:hover { color: #c8102e; text-decoration: underline; }
+
+.breaking-strip { background: #c8102e; color: #fff; padding: 0.55rem 5vw; font-family: Arial, sans-serif; font-size: 0.84rem; }
+
+.paper-grid { width: min(92vw, 74rem); margin: 1.5rem auto 2.5rem; display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+.main-desk { flex: 1 1 62%; min-width: 0; display: flex; flex-direction: column; gap: 1.4rem; }
+.sidebar-desk { flex: 1 1 31%; min-width: 17.5rem; background: #fff; border: 1px solid #d5d3cd; padding: 1.1rem; }
+
+.lead-story { background: #fff; border: 1px solid #d5d3cd; padding: 1.2rem; }
+.lead-story img { width: 100%; height: clamp(11rem, 25vw, 19rem); object-fit: cover; display: block; margin-bottom: 0.9rem; border: 1px solid #e0ded8; }
+.category-tag { display: inline-block; font-family: Arial, sans-serif; font-size: 0.72rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.06em; color: #c8102e; margin-bottom: 0.35rem; }
+.lead-story h2 { font-size: clamp(1.3rem, 2.3vw, 1.8rem); line-height: 1.22; margin-bottom: 0.55rem; }
+.lead-story p { font-size: 0.96rem; color: #333; margin-bottom: 0.75rem; }
+.byline { font-family: Arial, sans-serif; font-size: 0.78rem; color: #666; }
+
+.secondary-list { background: #fff; border: 1px solid #d5d3cd; padding: 1.1rem 1.2rem; display: flex; flex-direction: column; gap: 1.1rem; }
+.news-row { padding-bottom: 1.1rem; border-bottom: 1px solid #e6e4de; }
+.news-row:last-child { border-bottom: none; padding-bottom: 0; }
+.news-row h3 { font-size: 1.12rem; line-height: 1.3; margin: 0.2rem 0 0.4rem; }
+.news-row p { font-size: 0.92rem; color: #3d3d3d; margin-bottom: 0.45rem; }
+
+.sidebar-desk h3 { font-family: Arial, sans-serif; font-size: 0.98rem; text-transform: uppercase; letter-spacing: 0.04em; padding-bottom: 0.5rem; margin-bottom: 0.9rem; border-bottom: 2px solid #1a1a1a; }
+.wire-item { padding-bottom: 0.85rem; margin-bottom: 0.85rem; border-bottom: 1px solid #e6e4de; }
+.wire-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.wire-item h4 { font-size: 0.96rem; line-height: 1.35; margin: 0.2rem 0 0.3rem; }
+.wire-item p { font-size: 0.85rem; color: #4a4a4a; }
+
+.site-footer { background: #181818; color: #ccc; text-align: center; padding: 1rem 5vw; font-family: Arial, sans-serif; font-size: 0.8rem; }
+
+@media (max-width: 900px) {
+  html { font-size: 15px; }
+  .paper-grid { width: 94vw; gap: 1.15rem; }
+  .main-desk, .sidebar-desk { flex: 1 1 100%; min-width: 0; }
+}
+
+@media (max-width: 560px) {
+  html { font-size: 14px; }
+  .masthead { padding: 1.8vh 4vw 1.4vh; }
+  .section-nav { gap: 0.85rem; }
+  .paper-grid { width: 95vw; margin: 1rem auto 2rem; gap: 1rem; }
+  .lead-story, .secondary-list, .sidebar-desk { padding: 0.9rem; }
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-top">
+    <h1>The <span>Chitkara</span> Chronicle</h1>
+    <div class="edition-info">Rajpura Campus Edition &bull; Dec 4, 2026</div>
+  </div>
+  <nav class="section-nav">
+    <a href="#academics">Academics</a>
+    <a href="#tech-events">Tech &amp; Hackathons</a>
+    <a href="#campus-life">Campus Life</a>
+    <a href="#notices">Bulletin</a>
+  </nav>
+</header>
+
+<div class="breaking-strip">
+  <strong>Campus Bulletin:</strong> End-semester web technologies practical evaluations begin across CSE groups.
+</div>
+
+<main class="paper-grid">
+  <section class="main-desk">
+    <article class="lead-story" id="academics">
+      <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=80" alt="University campus buildings and pathway">
+      <span class="category-tag">Academics</span>
+      <h2>First-Year CSE Batches Gear Up for Practical File Evaluations</h2>
+      <p>Students across Semester 1 sections are finalizing standalone HTML5, CSS3, and C programming lab repositories ahead of external viva sessions. Faculty advisors have instructed groups to verify file naming, responsive layouts, and deployed project links prior to submission.</p>
+      <div class="byline">By Campus Desk &bull; Dec 2, 2026 &bull; 3 min read</div>
+    </article>
+
+    <div class="secondary-list">
+      <article class="news-row" id="tech-events">
+        <span class="category-tag">Tech &amp; Conferences</span>
+        <h3>91 Student Teams Compete in 24-Hour Cybersecurity Hackathon</h3>
+        <p>Organized by the Centre for Research and Innovation on campus, the overnight coding sprint challenged undergraduate developers to build automated threat detection and network defense prototypes.</p>
+        <div class="byline">Department of CSE &bull; 4 min read</div>
+      </article>
+
+      <article class="news-row">
+        <span class="category-tag">Sustainability</span>
+        <h3>Student Innovators Present 28 Clean-Tech Prototypes at Campus Showcase</h3>
+        <p>Engineering and design teams demonstrated working models covering solar efficiency, smart water monitoring, and zero-waste campus initiatives during the two-day exhibition.</p>
+        <div class="byline">Student Affairs &bull; 3 min read</div>
+      </article>
+
+      <article class="news-row" id="campus-life">
+        <span class="category-tag">Campus Life</span>
+        <h3>Central Library Extends Reading Hall Hours Through Exam Fortnight</h3>
+        <p>To support evening study groups and project teams, quiet reading zones and digital reference terminals will remain open until midnight on weekdays.</p>
+        <div class="byline">Library Committee &bull; 2 min read</div>
+      </article>
+    </div>
+  </section>
+
+  <aside class="sidebar-desk" id="notices">
+    <h3>Campus Wire</h3>
+
+    <div class="wire-item">
+      <span class="category-tag">Examinations</span>
+      <h4>Lab Attendance &amp; Practical Rubrics Published on Portal</h4>
+      <p>Students can check batch-wise viva timings and lab room allocations under the academic notice tab.</p>
+    </div>
+
+    <div class="wire-item">
+      <span class="category-tag">Clubs</span>
+      <h4>Open-Source &amp; Git Workshop Scheduled This Saturday</h4>
+      <p>Beginner session covering repository setup, branching, and static site hosting for first-year students.</p>
+    </div>
+
+    <div class="wire-item">
+      <span class="category-tag">Sports</span>
+      <h4>Inter-Departmental Badminton &amp; Table Tennis Trials</h4>
+      <p>Registrations close at 5:00 PM at the indoor sports complex desk.</p>
+    </div>
+
+    <div class="wire-item">
+      <span class="category-tag">Transport</span>
+      <h4>Evening Shuttle Schedule Updated for Patiala &amp; Chandigarh Routes</h4>
+      <p>Additional late-evening buses added during practical submission week.</p>
+    </div>
+
+    <div class="wire-item">
+      <span class="category-tag">Cafeteria</span>
+      <h4>SquareOne Outlets Introduce Winter Evening Menu</h4>
+      <p>Hot beverages and quick snack combos available between 4:00 PM and 8:00 PM.</p>
+    </div>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  The Chitkara Chronicle &bull; Campus News &amp; Responsive Web Layout Practical
+</footer>
+
+</body>
+</html>

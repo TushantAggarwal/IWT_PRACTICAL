@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+A student profile card for Tushant Aggarwal illustrates CSS inheritance, selector types, and specificity. Base font and color rules on body inherit down, while element/grouping selectors (h1, h2, h3, p), .card/.badge/.info > span/.skills ul, and a[href^="mailto"] / input[type="text"] target specific elements. #student-header overrides .header-box and header to show ID specificity. The screenshot shows the crimson header, academic details, skill badges, and readonly bio box.

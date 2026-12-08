@@ -1,0 +1,85 @@
+Client–Server Architecture:
+Client–Server Architecture is a network model in which a client sends requests to a server, and the server processes those requests and sends back responses.
+For example, when we open a website in Google Chrome, the browser acts as a client and the website's server provides the requested information.
+
+Working:
+
+1.	User enters a website URL in the browser.
+2.	Browser sends a request to the server.
+3.	Server processes the request.
+4.	Server sends a response to the browser.
+5.	Browser displays the webpage.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HTTP (Hypertext Transfer Protocol):
+HTTP is a communication protocol used to transfer information between web browsers and web servers.
+Common HTTP methods:
+•	GET – Retrieves information.
+•	POST – Sends data to the server.
+•	PUT – Updates or replaces data.
+•	DELETE – Deletes a resource.
+
+HTTP Status Codes:
+Code                                   Description
+200	OK – Successful request
+201	Created
+301	Permanent Redirect
+400	Bad Request
+401	Unauthorized
+403	Forbidden
+404	Not Found
+500	Internal Server Error
+
+
+
+
+
+
+
+
+
+
+
+
+HTTPS:
+HTTPS is the secure version of HTTP. It uses TLS encryption to protect data exchanged between the browser and server.
+
+2. Browser Developer Tools
+Browser Developer Tools are built-in tools used to inspect and debug websites. The Network tab helps us observe HTTP requests, responses, status codes and loading times.
+
+3. Procedure
+1.	Open Google Chrome.
+2.	Visit https://www.google.com.
+3.	Right-click and select Inspect.
+4.	Open the Network tab.
+5.	Refresh the webpage.
+6.	Observe the list of network requests.
+7.	Click on any request and open Headers.
+8.	Observe Request URL, Request Method and Status Code.
+9.	Check the Response Headers.
+
+4. Observation:-
+      Parameter                    Observation	
+Website	Google
+Request Method	  GET
+Protocol	HTTPS
+Status Code	200 OK (example)
+Resource Type	Document
+Content Type	text/html
+	
+	
+OVERVIEW :- 
+This lab covers client–server communication and inspecting HTTP traffic in Chrome Developer Tools. It outlines the request–response flow, common methods (GET, POST, PUT, DELETE), status codes (such as 200, 201, 301, 400, 401, 403, 404, and 500), and TLS encryption used by HTTPS. A diagram compares traditional client–server and SQLite serverless setups. Following the steps on [https://www.google.com](https://www.google.com) via Inspect > Network > Headers records a GET request over HTTPS with status 200 OK (example) and text/html document type.	

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp 11 - CSS Types, Selectors &amp; Typography | Chitkara University</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style11.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .section-heading {
+            color: #1b365d;
+            font-size: 1.3rem;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 6px;
+            margin-bottom: 12px;
+        }
+
+        .unit-badge {
+            display: inline-block;
+            background-color: #eef3f8;
+            color: #1b365d;
+            border: 1px solid #c5d4e6;
+            padding: 3px 8px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-right: 6px;
+        }
+
+        .quote-text {
+            font-family: Georgia, serif;
+            font-style: italic;
+            color: #444444;
+            border-left: 3px solid #c8102e;
+            padding-left: 12px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Chitkara University &mdash; Department of CSE</h1>
+        <p>Introduction to Web Technologies (26CSE0106) &bull; Experiment 11: CSS Styling</p>
+    </header>
+
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#selectors">Selectors &amp; Units</a>
+        <a href="#typography">Typography</a>
+    </nav>
+
+    <main class="container">
+        <section id="overview" class="card">
+            <h2 class="section-heading">1. Inline, Internal &amp; External CSS</h2>
+            <p>
+                This webpage combines all three methods of applying CSS. The header, navigation bar, layout width, and base colors are controlled by the external <strong>style.css</strong> file, while section headings and badges use internal CSS inside the head tag.
+            </p>
+
+            <!-- Inline CSS -->
+            <p style="background-color: #fff6f7; border: 1px solid #f0b8c1; color: #9e0b22; padding: 10px 14px; font-weight: bold;">
+                Notice (Inline CSS): This alert box is styled directly inside the paragraph tag using the style attribute.
+            </p>
+        </section>
+
+        <section id="selectors" class="card">
+            <h2 id="highlight-topic">2. CSS Selectors, Colors &amp; Units</h2>
+            <p>
+                Different selectors target specific parts of the page, while relative and absolute units keep spacing consistent across screen sizes:
+            </p>
+            <div>
+                <span class="unit-badge">px (Borders &amp; Padding)</span>
+                <span class="unit-badge">rem (Headings)</span>
+                <span class="unit-badge">em (Badges)</span>
+                <span class="unit-badge">% (Container Width)</span>
+            </div>
+            <ul class="topic-list">
+                <li><strong>Element Selectors:</strong> Used on <code>body</code>, <code>header</code>, <code>nav</code>, and <code>footer</code>.</li>
+                <li><strong>Class Selectors:</strong> Used on <code>.container</code>, <code>.card</code>, and <code>.section-heading</code>.</li>
+                <li><strong>ID Selector:</strong> Used on <code>#highlight-topic</code> for uppercase crimson styling.</li>
+            </ul>
+        </section>
+
+        <section id="typography" class="card">
+            <h2 class="section-heading">3. Typography &amp; Text Formatting</h2>
+            <p>
+                Good readability depends on font pairing, line height (<code>1.6</code>), letter spacing, and alignment. Sans-serif fonts work well for body text, while serif fonts add contrast to notes and quotes.
+            </p>
+            <p class="quote-text">
+                "Clean HTML gives structure to a webpage, and well-organized CSS brings clarity and visual hierarchy."
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        Chitkara University, Punjab &bull; B.E. CSE (26CSE0106) &bull; Practical File Experiment 11
+    </footer>
+
+</body>
+</html>

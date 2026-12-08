@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+This page for "Introduction to Web Technologies (26CSE0106)" demonstrates <head> metadata and semantic HTML5 layout. It sets <title>, description, keywords, author, robots, a canonical link, and an inline SVG data-URI favicon, paired with <header>, <nav>, <main>, <section>, <article>, <figure>, <aside>, and <footer>. Internal CSS builds a desktop flex row that stacks into a column below 768px. The screenshot shows the header, syllabus modules, course details sidebar, and footer..

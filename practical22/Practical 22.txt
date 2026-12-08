@@ -1,0 +1,3 @@
+OVERVIEW :-
+
+Step 1 provides "Bhookh & Brew - Campus Cafe" (index.html), while Steps 2–5 cover GitHub Pages setup and verification. Instructions walk through creating a repository, uploading or pushing files via Git (git init, git add index.html style.css script.js, commit, main branch, remote push), enabling GitHub Pages from main and / (root), and checking Lighthouse and 200 OK responses in DevTools. The screenshot shows the IWT repository with practical01.html–practical23.html, style.css, and media files.

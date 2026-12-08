@@ -1,0 +1,3 @@
+OVERVIEW :- 
+
+A personal profile page for Tushant Aggarwal is built using basic HTML5 structure, <h1> and <h2> headings, paragraphs, <hr> dividers, <u>, <strong>, and <b> formatting, unordered lists, and links. It places my photo.jpg.jpeg on the right with align="right" alongside phone and email lines. The first "About Me" paragraph uses inline red text (rgb(204, 7, 20)), followed by bulleted sections for hobbies, goals, and education. The screenshot shows a light-green page with a centered underlined title, right-aligned photo, red intro text, and three bullet lists.

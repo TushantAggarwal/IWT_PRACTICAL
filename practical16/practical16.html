@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>26CSE0106 - Lab 16 Checklist</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #eee; color: #222; padding: 20px 14px; line-height: 1.5; }
+    .box { max-width: 740px; margin: 0 auto; background: #fff; border: 1px solid #ccc; padding: 20px; }
+
+    header { border-bottom: 2px solid #b80d28; padding-bottom: 10px; margin-bottom: 16px; }
+    header h1 { font-size: 20px; color: #111; }
+    header p { font-size: 13px; color: #555; margin-top: 3px; }
+
+    header h1::before { content: "[Exp 16] "; color: #b80d28; font-size: 15px; }
+    header h1::after { content: " - 26CSE0106"; color: #666; font-size: 14px; font-weight: normal; }
+
+    nav { margin-bottom: 18px; }
+    nav a { display: inline-block; text-decoration: none; font-size: 13px; color: #222; background: #e8e8e8; padding: 5px 11px; margin-right: 6px; border: 1px solid #ccc; }
+    nav a:hover { background: #b80d28; color: #fff; border-color: #b80d28; }
+    nav a:active { background: #8c081d; }
+    nav a:focus { outline: 2px solid #222; outline-offset: 1px; }
+
+    .list { list-style: none; margin-bottom: 18px; border: 1px solid #ddd; }
+    .list li { padding: 8px 10px; border-bottom: 1px solid #ddd; font-size: 14px; }
+    .list li:last-child { border-bottom: none; }
+    .list li:nth-child(even) { background: #f8f8f8; }
+    .list li:hover { background: #fff6f6; }
+
+    .list li::before { content: "> "; color: #b80d28; font-weight: bold; }
+    .list li.done::after { content: " (Done)"; color: #1f7a38; font-size: 12px; font-weight: bold; }
+
+    blockquote { background: #f7f7f7; border-left: 3px solid #b80d28; padding: 12px 14px; font-size: 14px; color: #333; margin-bottom: 18px; }
+    blockquote::before { content: '"'; font-size: 20px; color: #b80d28; font-weight: bold; }
+    blockquote::after { content: '"'; font-size: 20px; color: #b80d28; font-weight: bold; }
+
+    .form label { display: block; font-size: 13px; font-weight: bold; margin-bottom: 5px; }
+    .form label.req::after { content: " *"; color: #b80d28; }
+    .form input { width: 100%; padding: 7px 9px; border: 1px solid #999; font-size: 14px; margin-bottom: 10px; }
+    .form input:focus { border-color: #b80d28; outline: none; }
+    .form input:valid { border-color: #1f7a38; }
+
+    button { background: #b80d28; color: #fff; border: 1px solid #8c081d; padding: 7px 14px; font-size: 13px; cursor: pointer; }
+    button:hover { background: #960a20; }
+    button::after { content: " >>"; }
+
+    p::selection { background: #ffd6dc; color: #111; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <header>
+      <h1>Pseudo-Classes &amp; Pseudo-Elements</h1>
+      <p>Tushant Aggarwal | Roll No: 2610990437 | Group G-13</p>
+    </header>
+
+    <nav>
+      <a href="#list">Tasks</a>
+      <a href="#note">Note</a>
+      <a href="#update">Update</a>
+    </nav>
+
+    <ul class="list" id="list">
+      <li class="done">Create basic HTML structure</li>
+      <li class="done">Add hover, focus and nth-child rules</li>
+      <li>Use ::before and ::after for text markers</li>
+      <li>Check output in browser</li>
+    </ul>
+
+    <blockquote id="note">
+      <p>Pseudo-elements let us add symbols and labels through CSS without touching the HTML tags.</p>
+    </blockquote>
+
+    <form class="form" id="update" action="#" method="post">
+      <label class="req" for="exp">Experiment Name</label>
+      <input type="text" id="exp" name="exp" placeholder="Experiment 16" required>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
